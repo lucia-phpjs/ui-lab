@@ -1,0 +1,255 @@
+/* Contenedor principal de pestañas Zodíaco */
+#mis-signosz {
+  display: grid;
+  grid-template-columns: 1fr 160px;
+  gap: 14px;
+  padding: 12px;
+  border-radius: 8px;
+  background: var(--fondo, #1a1a1a);
+  color: var(--color, #fff);
+  border: 1px solid var(--borde, #333);
+  transition: background 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+/* Ocultar radio buttons */
+#mis-signosz input[type="radio"] {
+  display: none;
+}
+
+/* Ocultar todos los paneles por defecto */
+.signo-panel {
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+/* Mostrar panel según el radio activo */
+#tab-aries:checked ~ .mis-signos-izquierda .signo-panel.aries,
+#tab-tauro:checked ~ .mis-signos-izquierda .signo-panel.tauro,
+#tab-geminis:checked ~ .mis-signos-izquierda .signo-panel.geminis,
+#tab-cancer:checked ~ .mis-signos-izquierda .signo-panel.cancer,
+#tab-leo:checked ~ .mis-signos-izquierda .signo-panel.leo,
+#tab-virgo:checked ~ .mis-signos-izquierda .signo-panel.virgo,
+#tab-libra:checked ~ .mis-signos-izquierda .signo-panel.libra,
+#tab-escorpio:checked ~ .mis-signos-izquierda .signo-panel.escorpio,
+#tab-sagitario:checked ~ .mis-signos-izquierda .signo-panel.sagitario,
+#tab-capricornio:checked ~ .mis-signos-izquierda .signo-panel.capricornio,
+#tab-acuario:checked ~ .mis-signos-izquierda .signo-panel.acuario,
+#tab-piscis:checked ~ .mis-signos-izquierda .signo-panel.piscis {
+  display: grid;
+}
+
+/* Cabecera del signo */
+.signo-panel .cabecera {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  background: var(--gradiente, var(--fondo2));
+  border: 1px solid var(--borde);
+}
+
+.signo-panel .imagencita {
+  font-size: 2.6rem;
+  line-height: 1;
+}
+
+.signo-panel .titulito b {
+  display: block;
+  font-family: var(--fuentetitulo);
+  font-size: 2rem;
+  color: var(--color);
+}
+
+.signo-panel .titulito i {
+  display: block;
+  font-family: var(--fuentecuerpo);
+  font-style: normal;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* Columna izquierda: avatar + paleta */
+.adentro-iz {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.adentro-iz .avatar {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid var(--borde);
+}
+
+.adentro-iz .paleta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.adentro-iz .color-paleta {
+  padding: 10px 6px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  border: 1px solid rgba(0, 0, 0, 0.25);
+}
+
+/* Columna derecha: :root + botón */
+.adentro-der pre {
+  margin: 0 0 10px;
+  background: #141414;
+  color: #7fffd4;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  overflow-x: auto;
+  border: 1px solid var(--borde);
+}
+
+.btn-copiar {
+  width: 100%;
+  padding: 9px 12px;
+  background: var(--acento2, #40387c);
+  color: #fff;
+  border: 1px solid var(--borde, #333);
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+.btn-copiar:hover {
+  opacity: 0.9;
+}
+
+.btn-copiar:active {
+  transform: scale(0.98);
+}
+
+/* Botonera fija a la derecha */
+.mis-signos-derecha {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.btn-signo {
+  padding: 7px 10px;
+  border-radius: 4px;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.28);
+  color: var(--color);
+  border: 1px solid var(--borde);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.btn-signo:hover {
+  background: var(--acento1);
+  color: #111;
+}
+
+/* Estado activo del label según el radio seleccionado */
+#tab-aries:checked ~ .mis-signos-derecha label[for="tab-aries"],
+#tab-tauro:checked ~ .mis-signos-derecha label[for="tab-tauro"],
+#tab-geminis:checked ~ .mis-signos-derecha label[for="tab-geminis"],
+#tab-cancer:checked ~ .mis-signos-derecha label[for="tab-cancer"],
+#tab-leo:checked ~ .mis-signos-derecha label[for="tab-leo"],
+#tab-virgo:checked ~ .mis-signos-derecha label[for="tab-virgo"],
+#tab-libra:checked ~ .mis-signos-derecha label[for="tab-libra"],
+#tab-escorpio:checked ~ .mis-signos-derecha label[for="tab-escorpio"],
+#tab-sagitario:checked ~ .mis-signos-derecha label[for="tab-sagitario"],
+#tab-capricornio:checked ~ .mis-signos-derecha label[for="tab-capricornio"],
+#tab-acuario:checked ~ .mis-signos-derecha label[for="tab-acuario"],
+#tab-piscis:checked ~ .mis-signos-derecha label[for="tab-piscis"] {
+  background: var(--acento1);
+  color: #111;
+  border-color: var(--acento1);
+}
+
+/* ===========================
+   VARIABLES :ROOT POR SIGNO
+=========================== */
+#mis-signosz:has(#tab-aries:checked) {
+  --fondo: #c6b2b1; --color: #1a0401; --borde: #6a5321; --fondo2: #916e69;
+  --acento1: #d59740; --acento2: #9d2318;
+  --fuentetitulo: 'Cinzel Decorative', serif; --fuentecuerpo: 'Plus Jakarta Sans', sans-serif;
+  --gradiente: linear-gradient(45deg, #ddcdcd, #906866);
+}
+#mis-signosz:has(#tab-tauro:checked) {
+  --fondo: #41241e; --color: #b2b1b7; --borde: #633721; --fondo2: #230e0b;
+  --acento1: #c74e70; --acento2: #649c1f;
+  --fuentetitulo: 'Cormorant Garamond', serif; --fuentecuerpo: 'DM Sans', sans-serif;
+  --gradiente: radial-gradient(#593127, #261110);
+}
+#mis-signosz:has(#tab-geminis:checked) {
+  --fondo: #b3a799; --color: #1A1614; --borde: #cbb69b; --fondo2: #b2a698;
+  --acento1: #937522; --acento2: #D6AF5D;
+  --fuentetitulo: 'Syne', sans-serif; --fuentecuerpo: 'Inter', sans-serif;
+  --gradiente: radial-gradient(#b2a698, #634d41);
+}
+#mis-signosz:has(#tab-cancer:checked) {
+  --fondo: #345765; --color: #eef6f8; --borde: #2d4d5c; --fondo2: #497379;
+  --acento1: #a8dadc; --acento2: #7c2517;
+  --fuentetitulo: 'Playfair Display', serif; --fuentecuerpo: 'Lora', serif;
+  --gradiente: radial-gradient(#345765, #497379);
+}
+#mis-signosz:has(#tab-leo:checked) {
+  --fondo: #f3d2b1; --color: #1c1411; --borde: #4b1402; --fondo2: #6b424a;
+  --acento1: #d9ae0f; --acento2: #b85723;
+  --fuentetitulo: 'Cinzel', serif; --fuentecuerpo: 'Montserrat', sans-serif;
+  --gradiente: linear-gradient(177deg, #f2d7ba, #1d0a0e);
+}
+#mis-signosz:has(#tab-virgo:checked) {
+  --fondo: #541f0f; --color: #faedcd; --borde: #d4a373; --fondo2: #a4613d;
+  --acento1: #2b0d07; --acento2: #267714;
+  --fuentetitulo: 'Libre Baskerville', serif; --fuentecuerpo: 'Source Sans 3', sans-serif;
+  --gradiente: radial-gradient(#a4613d, #541f0f);
+}
+#mis-signosz:has(#tab-libra:checked) {
+  --fondo: #6f6e81; --color: #0a0a0a; --borde: #d8d4f2; --fondo2: #b0aecf;
+  --acento1: #944187; --acento2: #463570;
+  --fuentetitulo: 'Italiana', serif; --fuentecuerpo: 'Raleway', sans-serif;
+  --gradiente: linear-gradient(#6f6e81, #928ecc);
+}
+#mis-signosz:has(#tab-escorpio:checked) {
+  --fondo: #17161b; --color: #ede6ea; --borde: #8c4a63; --fondo2: #573140;
+  --acento1: #c97b96; --acento2: #3d1e2a;
+  --fuentetitulo: 'Grenze Gotisch', serif; --fuentecuerpo: 'Work Sans', sans-serif;
+  --gradiente: radial-gradient(#573140, #17161b);
+}
+#mis-signosz:has(#tab-sagitario:checked) {
+  --fondo: #697da1; --color: #232324; --borde: #d9e2ec; --fondo2: #adb5c5;
+  --acento1: #ac4159; --acento2: #281d47;
+  --fuentetitulo: 'Fraunces', serif; --fuentecuerpo: 'Outfit', sans-serif;
+  --gradiente: linear-gradient(232deg, #697da1, #adb5c5);
+}
+#mis-signosz:has(#tab-capricornio:checked) {
+  --fondo: #352725; --color: #f2eceb; --borde: #9b8a8e; --fondo2: #594643;
+  --acento1: #878d6e; --acento2: #241918;
+  --fuentetitulo: 'Bodoni Moda', serif; --fuentecuerpo: 'Archivo', sans-serif;
+  --gradiente: radial-gradient(#352725, #9b8a8e, #352725);
+}
+#mis-signosz:has(#tab-acuario:checked) {
+  --fondo: #592b4f; --color: #fdf2fa; --borde: #e0b1cb; --fondo2: #ad7aa5;
+  --acento1: #143955; --acento2: #991285;
+  --fuentetitulo: 'Space Grotesk', sans-serif; --fuentecuerpo: 'Rubik', sans-serif;
+  --gradiente: linear-gradient(146deg, #592b4f, #ad7aa5);
+}
+#mis-signosz:has(#tab-piscis:checked) {
+  --fondo: #4b5e7d; --color: #f0f6fc; --borde: #bcd4e6; --fondo2: #667ea4;
+  --acento1: #c2a2c9; --acento2: #2b3a55;
+  --fuentetitulo: 'Yeseva One', serif; --fuentecuerpo: 'Quicksand', sans-serif;
+  --gradiente: radial-gradient(#8ea9ce, #667ea4, #4b5e7d);
+}

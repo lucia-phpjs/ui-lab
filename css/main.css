@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #141414;
+  color: white;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+h1 {
+  text-transform: uppercase;
+  display: block;
+  text-align: left;
+  background: linear-gradient(45deg, #40387c, #2f7c51ad);
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.25s ease;
+}
+
+h1:hover {
+  padding-left: 18px;
+  letter-spacing: 3px;
+  border-bottom: 4px solid #111;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2a2a2a;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #40387c;
+  border-radius: 3px;
+}
+
+#probadorhovers {
+  margin: 0;
+  border: 1px solid #111;
+  display: grid;
+  grid-template-columns: 200px 1fr 350px;
+  height: 100vh;
+  background: #1a1a1a;
+  color: white;
+  font-size: 16px;
+}
+
+#menu {
+  background: #111;
+  padding: 20px;
+  border-right: 2px solid #333;
+  overflow-y: auto;
+}
+
+#menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#menu li {
+  padding: 8px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.2s ease;
+}
+
+#menu li:hover {
+  background: #262626;
+}
+
+#menu li.active {
+  background: #40387c;
+  color: #fff;
+  font-weight: bold;
+}
+
+#galeria {
+  padding: 20px;
+  overflow-y: auto;
+}
+
+#galeria section {
+  display: none;
+}
+
+#galeria section.active {
+  display: block;
+}
+
+.caja6 {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hover-card {
+  width: 200px;
+  height: 150px;
+  position: relative;
+  overflow: hidden;
+  background-color: #666;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #fff;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.95em;
+  border-radius: 6px;
+  cursor: pointer;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.7);
+  transition: all 0.4s ease;
+}
+
+#code-view {
+  background: #111;
+  border-left: 2px solid #333;
+  padding: 12px;
+  overflow-y: auto;
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.btn-copy {
+  background: #40387c;
+  color: #fff;
+  border: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+  transition: background 0.2s ease;
+}
+
+.btn-copy:hover {
+  background: #554aa0;
+}
+
+pre {
+  background: #222;
+  padding: 10px;
+  border-radius: 6px;
+  margin: 6px 0 12px;
+  color: #7fffd4;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-size: 0.85rem;
+}

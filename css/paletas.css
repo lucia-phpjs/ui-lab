@@ -1,0 +1,201 @@
+/* Contenedor de paletas */
+#mispaletas {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 0.5em;
+  align-items: stretch;
+  justify-content: center;
+  gap: 12px;
+}
+
+.cuadrado-paleta {
+  background: #222;
+  border: 1px solid #000;
+  padding: 10px;
+  min-width: 45%;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.cuadrado-paleta:hover {
+  transform: translateY(-3px);
+  border-color: #ae9767;
+}
+
+.cuadrado-paleta.full-width {
+  min-width: 97% !important;
+}
+
+/* Cabecera con imagen + overlay oscuro */
+.fondo-paleta {
+  height: 200px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-size: cover;
+  background-position: center;
+  background-color: #11111194;
+  background-blend-mode: overlay;
+  border-radius: 4px 4px 0 0;
+  padding: 10px;
+}
+
+.fondo-paleta b {
+  font-size: 50px;
+  display: block;
+  text-align: center;
+  text-shadow: 1px 2px 6px rgba(0, 0, 0, 0.9);
+  color: #fff;
+}
+
+.fondo-paleta i {
+  font-size: 14px;
+  font-style: normal;
+  display: block;
+  text-align: center;
+  color: #f0f0f0;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+}
+
+/* Franja de 6 colores */
+.colores-paleta {
+  display: flex;
+  flex-wrap: nowrap;
+  height: 110px;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid #000;
+  background: #141414;
+}
+
+.color-paleta {
+  height: 100%;
+  flex: 1;
+  border-radius: 2px;
+}
+
+/* Ocultamos el bloque de texto plano (lo lee JS para #code-view) */
+.info-paleta {
+  display: none;
+}
+
+/* ===========================
+   TIPOGRAFÍAS POR DEIDAD
+=========================== */
+.titulo-paleta.olimpo b { font-family: 'Cinzel Decorative', serif; font-weight: 700; }
+.titulo-paleta.olimpo i { font-family: 'Plus Jakarta Sans', sans-serif; text-transform: uppercase; }
+
+.titulo-paleta.zeus b { font-family: 'Caesar Dressing', display; font-weight: 400; }
+.titulo-paleta.zeus i { font-family: 'Montserrat', sans-serif; }
+
+.titulo-paleta.hera b { font-family: 'Cormorant Garamond', serif; font-weight: 700; }
+.titulo-paleta.hera i { font-family: 'Lato', sans-serif; }
+
+.titulo-paleta.poseidon b { font-family: 'New Rocker', system-ui; font-weight: 400; }
+.titulo-paleta.poseidon i { font-family: 'Work Sans', sans-serif; }
+
+.titulo-paleta.hades b { font-family: 'UnifrakturMaguntia', cursive; font-weight: 400; }
+.titulo-paleta.hades i { font-family: 'Inter', sans-serif; }
+
+.titulo-paleta.demeter b { font-family: 'Fleur De Leah', cursive; font-weight: 400; }
+.titulo-paleta.demeter i { font-family: 'DM Sans', sans-serif; }
+
+.titulo-paleta.atenea b { font-family: 'Lora', serif; font-weight: 700; }
+.titulo-paleta.atenea i { font-family: 'Nunito Sans', sans-serif; }
+
+.titulo-paleta.hestia b { font-family: 'Great Vibes', cursive; font-weight: 700; }
+.titulo-paleta.hestia i { font-family: 'Nunito Sans', sans-serif; }
+
+.titulo-paleta.hefesto b { font-family: 'Philosopher', sans-serif; font-weight: 700; }
+.titulo-paleta.hefesto i { font-family: 'Calibri', sans-serif; }
+
+.titulo-paleta.afrodita b { font-family: 'Love Light', cursive; font-weight: 400; font-size: 64px; }
+.titulo-paleta.afrodita i { font-family: 'Raleway', sans-serif; }
+
+.titulo-paleta.ares b { font-family: 'Pirata One', system-ui; font-weight: 400; }
+.titulo-paleta.ares i { font-family: 'Roboto Condensed', sans-serif; }
+
+.titulo-paleta.apolo b { font-family: 'Playfair Display', serif; font-weight: 700; }
+.titulo-paleta.apolo i { font-family: 'Source Sans 3', sans-serif; }
+
+.titulo-paleta.artemisa b { font-family: 'Philosopher', sans-serif; font-weight: 700; }
+.titulo-paleta.artemisa i { font-family: 'Quicksand', sans-serif; }
+
+.titulo-paleta.hermes b { font-family: 'Vampiro One', system-ui; font-weight: 700; }
+.titulo-paleta.hermes i { font-family: 'Space Grotesk', sans-serif; }
+
+.titulo-paleta.dioniso b { font-family: 'Gochi Hand', cursive; font-weight: 400; }
+.titulo-paleta.dioniso i { font-family: 'Poppins', sans-serif; }
+
+.titulo-paleta.nemesis b { font-family: 'Cinzel', serif; font-weight: 700; letter-spacing: 0.05em; }
+.titulo-paleta.nemesis i { font-family: 'Urbanist', sans-serif; }
+
+.titulo-paleta.nike b { font-family: 'Bruno Ace SC', sans-serif; font-weight: 400; font-size: 44px; }
+.titulo-paleta.nike i { font-family: 'Exo 2', sans-serif; }
+
+.titulo-paleta.hecate b { font-family: 'Almendra Display', serif; font-weight: 700; }
+.titulo-paleta.hecate i { font-family: 'Spectral', serif; }
+
+.titulo-paleta.cupido b { font-family: 'Alex Brush', cursive; font-weight: 400; font-size: 62px; }
+.titulo-paleta.cupido i { font-family: 'Josefin Sans', sans-serif; }
+
+.titulo-paleta.atlas b { font-family: 'Black Ops One', system-ui; font-weight: 400; letter-spacing: 0.03em; }
+.titulo-paleta.atlas i { font-family: 'Barlow', sans-serif; }
+
+.titulo-paleta.cronos b { font-family: 'Marcellus', serif; font-weight: 400; letter-spacing: 0.04em; }
+.titulo-paleta.cronos i { font-family: 'Outfit', sans-serif; }
+
+.titulo-paleta.eris b { font-family: 'Splash', cursive; font-weight: 400; font-size: 58px; }
+.titulo-paleta.eris i { font-family: 'Rubik', sans-serif; }
+
+.titulo-paleta.medusa b { font-family: 'Metal Mania', system-ui; font-weight: 400; letter-spacing: 0.03em; }
+.titulo-paleta.medusa i { font-family: 'Manrope', sans-serif; }
+
+.titulo-paleta.persefone b { font-family: 'Cormorant Unicase', serif; font-weight: 700; letter-spacing: 0.03em; }
+.titulo-paleta.persefone i { font-family: 'Crimson Pro', serif; }
+
+.titulo-paleta.tanatos b { font-family: 'Grenze Gotisch', serif; font-weight: 700; font-size: 56px; }
+.titulo-paleta.tanatos i { font-family: 'Jost', sans-serif; }
+
+.titulo-paleta.aquiles b { font-family: 'Libre Baskerville', serif; font-weight: 700; letter-spacing: 0.02em; }
+.titulo-paleta.aquiles i { font-family: 'Work Sans', sans-serif; }
+
+.titulo-paleta.hercules b { font-family: 'Graduate', serif; font-weight: 400; letter-spacing: 0.04em; }
+.titulo-paleta.hercules i { font-family: 'Syne', sans-serif; }
+
+/* ===========================
+   IMÁGENES DE FONDO
+=========================== */
+.fondo-paleta.olimpo { background-image: url("https://cdna.artstation.com/p/assets/images/images/020/025/494/large/joshua-bermudez-tabiskon-low.jpg?1566034309"); background-position: top;}
+.fondo-paleta.zeus { background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGK46z--RuVBiBffinjzNJ6i2EdXZXFDuUbbtaH5CQnlqPBvpu3IaHzTRX&s=10"); }
+.fondo-paleta.hera { background-image: url("https://cdnb.artstation.com/p/assets/images/images/013/268/035/large/jaggu-dada-hera-mastery-final.jpg?1538832461"); background-position: top;}
+.fondo-paleta.poseidon { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/poseidon.jpg"); }
+.fondo-paleta.hades { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/hades.jpg"); }
+.fondo-paleta.demeter { background-image: url("https://static.wikia.nocookie.net/ageofempires/images/7/7e/Demeter_artwork_AoMR.webp/revision/latest/scale-to-width-down/1000?cb=20260127183206");background-position: top; }
+.fondo-paleta.hestia { background-image: url("https://static.wikia.nocookie.net/ageofempires/images/3/3f/Hestia_artwork_AoMR.webp/revision/latest/scale-to-width-down/1000?cb=20260127183211");background-position: top; }
+.fondo-paleta.hefesto { background-image: url("https://static.wikia.nocookie.net/ageofempires/images/b/b1/AoMRT_Greek_Hephaestus.webp/revision/latest/scale-to-width-down/1000?cb=20250701110524");background-position: top; }
+.fondo-paleta.atenea { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/athena.jpg"); }
+.fondo-paleta.afrodita { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/aphrodite.jpg"); }
+.fondo-paleta.ares { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/ares.jpg"); }
+.fondo-paleta.apolo { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/apollo.jpg"); }
+.fondo-paleta.artemisa { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/artemis.jpg"); }
+.fondo-paleta.hermes { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/mercury.jpg"); }
+.fondo-paleta.dioniso { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/bacchus.jpg"); }
+.fondo-paleta.nemesis { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/nemesis.jpg"); }
+.fondo-paleta.nike { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/nike.jpg"); }
+.fondo-paleta.cupido { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/cupid.jpg"); }
+.fondo-paleta.hecate { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/hecate.jpg"); }
+.fondo-paleta.eris { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/discordia.jpg"); }
+.fondo-paleta.atlas { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/atlas.jpg"); }
+.fondo-paleta.cronos { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/chronos.jpg"); }
+.fondo-paleta.medusa { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/medusa.jpg"); }
+.fondo-paleta.persefone { background-image: url("https://www.smitefire.com/images/god-wide-bgs/persephone.jpg"); }
+.fondo-paleta.tanatos { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/thanatos.jpg"); }
+.fondo-paleta.aquiles { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/achilles.jpg"); }
+.fondo-paleta.hercules { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/hercules.jpg"); }
