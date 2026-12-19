@@ -4,7 +4,8 @@
 
 ## Demo en vivo
 Podés probar la aplicación directamente acá:  
-**[https://lucia-phpjs.github.io/ui-lab/](https://lucia-phpjs.github.io/diseño-ui-lab/)**
+
+**[https://lucia-phpjs.github.io/ui-lab/](https://lucia-phpjs.github.io/ui-lab/)**
 
 ## Qué incluye
 * **Paletas Olimpo (`:root`):** 27 sistemas de color y tipografías de Google Fonts con identidad visual propia.
