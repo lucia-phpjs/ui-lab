@@ -199,3 +199,22 @@
 .fondo-paleta.tanatos { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/thanatos.jpg"); }
 .fondo-paleta.aquiles { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/achilles.jpg"); }
 .fondo-paleta.hercules { background-image: url("https://www.smitefire.com/images/v2/god-wide-bgs/hercules.jpg"); }
+
+/*** Responsive ***/
+@media (max-width: 700px) {
+  .cuadrado-paleta {
+    min-width: 100%;
+  }
+
+  .fondo-paleta {
+    height: 160px;
+  }
+
+  .fondo-paleta b {
+    font-size: 38px;
+  }
+
+  .colores-paleta {
+    height: 80px;
+  }
+}
